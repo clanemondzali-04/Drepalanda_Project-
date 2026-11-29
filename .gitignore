@@ -1,0 +1,13 @@
+# Fichiers temporaires
+__pycache__/
+*.pyc
+.vscode/
+
+# Environnements virtuels
+venv/
+.env/
+.venv/
+
+# Fichiers système
+Thumbs.db
+.DS_Store
